@@ -1,2 +1,2 @@
-# Installing-and-configuring-ws-service
-Installing and configuring  ws-service report
+# Installing-and-configuring-aws-service
+Installing and configuring  aws-service report
